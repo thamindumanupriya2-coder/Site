@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thamindu Manupriya | WordPress & Digital Automation Specialist</title>
+  <meta name="description" content="I build, optimize and automate WordPress websites that perform, engage and grow. WordPress & Digital Automation Specialist available on Fiverr and Upwork.">
+  <meta name="keywords" content="WordPress, Digital Automation, WooCommerce, SEO, Web Development, Freelancer">
+  <meta name="author" content="Thamindu Manupriya">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon / Website Tab Icon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- CUSTOM CURSOR                               -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PRELOADER                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="preloader" id="preloader">
+    <!-- Split halves for the exit animation -->
+    <div class="preloader-half preloader-top" id="preloaderTop"></div>
+    <div class="preloader-half preloader-bottom" id="preloaderBottom"></div>
+
+    <!-- Centered preloader content -->
+    <div class="preloader-content" id="preloaderContent">
+      <div class="preloader-logo-wrapper" id="preloaderLogoWrapper">
+        <svg class="tm-svg preloader-svg" id="preloaderSvg" viewBox="0 0 220 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="preloaderGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- T - outer outline -->
+          <path class="tm-draw tm-white" d="M6 6 H82 V24 H52 V84 H36 V24 H6 Z" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linejoin="miter"/>
+          <!-- T - inner outline -->
+          <path class="tm-draw tm-white-inner" d="M13 13 H75 V17 H45 V77 H43 V17 H13 Z" stroke="rgba(255,255,255,0.25)" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+          <!-- M - left vertical -->
+          <path class="tm-draw tm-white" d="M92 84 V6 H110 V84 Z" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linejoin="miter"/>
+          <!-- M - right vertical -->
+          <path class="tm-draw tm-white" d="M192 6 V84 H210 V6 Z" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linejoin="miter"/>
+          <!-- M - left vertical inner -->
+          <path class="tm-draw tm-white-inner" d="M98 78 V12 H104 V78 Z" stroke="rgba(255,255,255,0.25)" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+          <!-- M - right vertical inner -->
+          <path class="tm-draw tm-white-inner" d="M198 12 V78 H204 V12 Z" stroke="rgba(255,255,255,0.25)" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+          <!-- M - V shape (green, glowing) -->
+          <path class="tm-draw tm-green" d="M104 10 L151 68 L198 10" stroke="#CDF803" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#preloaderGlow)"/>
+          <path class="tm-draw tm-green-inner" d="M110 18 L151 58 L192 18" stroke="#CDF803" stroke-width="2" fill="none" opacity="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="preloader-name" id="preloaderName">THAMINDU MANUPRIYA</div>
+      <div class="preloader-counter-wrap">
+        <span class="preloader-counter" id="preloaderCounter">00</span><span class="preloader-percent">%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- STICKY GLASSMORPHIC HEADER                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <!-- Left: Logo -->
+      <a href="#home" class="header-logo" id="headerLogo">
+        <div class="header-logo-icon" id="headerLogoIcon">
+          <svg class="tm-svg header-svg" viewBox="0 0 220 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="headerGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <path d="M6 6 H82 V24 H52 V84 H36 V24 H6 Z" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linejoin="miter"/>
+            <path d="M13 13 H75 V17 H45 V77 H43 V17 H13 Z" stroke="rgba(255,255,255,0.25)" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+            <path d="M92 84 V6 H110 V84 Z" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linejoin="miter"/>
+            <path d="M192 6 V84 H210 V6 Z" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linejoin="miter"/>
+            <path d="M98 78 V12 H104 V78 Z" stroke="rgba(255,255,255,0.25)" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+            <path d="M198 12 V78 H204 V12 Z" stroke="rgba(255,255,255,0.25)" stroke-width="1" fill="none" stroke-linejoin="miter"/>
+            <path d="M104 10 L151 68 L198 10" stroke="#CDF803" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#headerGlow)"/>
+            <path d="M110 18 L151 58 L192 18" stroke="#CDF803" stroke-width="2" fill="none" opacity="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="header-logo-text">THAMINDU<br><span class="header-logo-text-dim">MANUPRIYA</span></span>
+      </a>
+
+      <!-- Center: Navigation -->
+      <nav class="header-nav" id="headerNav">
+        <a href="#home" class="nav-link active" data-section="home">HOME</a>
+        <a href="#services" class="nav-link" data-section="services">SERVICES</a>
+        <a href="#about" class="nav-link" data-section="about">ABOUT</a>
+        <a href="#portfolio" class="nav-link" data-section="portfolio">PORTFOLIO</a>
+        <a href="#contact" class="nav-link" data-section="contact">CONTACT</a>
+        <div class="nav-indicator" id="navIndicator"></div>
+      </nav>
+
+      <!-- Right: CTA -->
+      <a href="#contact" class="header-cta magnetic" id="headerCta">
+        <span class="header-cta-text">LET'S TALK</span>
+        <div class="header-cta-glow"></div>
+      </a>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- HERO SECTION                                -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <!-- Background layers -->
+    <div class="hero-grid-bg" id="heroGridBg"></div>
+    <canvas class="hero-particles" id="heroParticles"></canvas>
+
+    <div class="hero-inner">
+      <!-- Left Column: Content -->
+      <div class="hero-left">
+        <div class="hero-headline" id="heroHeadline">
+          <div class="headline-mask">
+            <h1 class="headline-word" id="hw1">Build.</h1>
+          </div>
+          <div class="headline-mask">
+            <h1 class="headline-word" id="hw2">Automate.</h1>
+          </div>
+          <div class="headline-mask">
+            <h1 class="headline-word headline-accent" id="hw3">Optimize.</h1>
+            <div class="accent-underline" id="accentUnderline"></div>
+          </div>
+        </div>
+
+        <p class="hero-subheadline" id="heroSubheadline">WORDPRESS &amp; DIGITAL AUTOMATION SPECIALIST</p>
+
+        <!-- CTA Block -->
+        <div class="hero-cta-block" id="heroCtaBlock">
+          <a href="https://www.fiverr.com/thamindumanu01" target="_blank" rel="noopener noreferrer" class="btn-primary magnetic" id="btnPrimary">
+            <span class="btn-primary-text">LET'S WORK TOGETHER →</span>
+            <div class="btn-primary-glow"></div>
+          </a>
+          <a href="#services" class="btn-secondary magnetic" id="btnSecondary">
+            <span class="btn-secondary-text">VIEW MY SERVICES</span>
+            <div class="btn-secondary-line"></div>
+          </a>
+        </div>
+
+        <!-- Freelance Profiles -->
+        <div class="hero-profiles" id="heroProfiles">
+          <span class="profiles-label">VERIFIED FREELANCE PLATFORMS:</span>
+          <div class="profile-badges">
+            <a href="https://www.fiverr.com/thamindumanu01" target="_blank" rel="noopener noreferrer" class="badge badge-fiverr" id="badgeFiverr">
+              <span class="badge-dot"></span>
+              Fiverr ↗
+            </a>
+            <div class="badge badge-upwork" id="badgeUpwork">
+              Upwork
+              <span class="badge-tag">SOON</span>
+              <div class="badge-tooltip" id="upworkTooltip">Upwork profile link launching soon</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: 3D Technical Visual -->
+        <div class="parallax-scene" id="parallaxScene">
+          <!-- Tactical HUD Rings & Crosshairs -->
+          <div class="hud-crosshair"></div>
+          <div class="hud-ring hud-ring-1"></div>
+          <div class="hud-ring hud-ring-2"></div>
+
+          <!-- Ambient Background Watermark Text -->
+          <div class="scene-bg-text" id="sceneBgText">
+            <div class="bg-tech-frame">
+              <div class="bg-corner bg-corner-tl"></div>
+              <div class="bg-corner bg-corner-tr"></div>
+              <div class="bg-corner bg-corner-bl"></div>
+              <div class="bg-corner bg-corner-br"></div>
+            </div>
+            <div class="bg-text-row row-thamindu">
+              <span class="bg-tech-tag">[ 01 ]</span>
+              <span class="bg-text-thamindu"><span class="bg-char-white">T</span>HAMINDU</span>
+            </div>
+            <div class="bg-text-line">
+              <div class="bg-line-dot"></div>
+            </div>
+            <div class="bg-text-row row-manupriya">
+              <span class="bg-text-manupriya"><span class="bg-char-green">M</span>ANUPRIYA</span>
+              <span class="bg-tech-tag">[ SPECIALIST ]</span>
+            </div>
+          </div>
+
+          <!-- Connection lines SVG -->
+          <svg class="connection-svg" id="connectionSvg" viewBox="0 0 500 500" fill="none" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <filter id="lineGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Lines rendered by JavaScript -->
+          </svg>
+
+          <!-- Core node -->
+          <div class="core-node" id="coreNode">
+            <div class="core-node-ring"></div>
+            <div class="core-node-ring core-node-ring-2"></div>
+            <svg class="tm-svg core-svg" viewBox="0 0 220 90" fill="none">
+              <!-- Bolder 4.5px white outline paths -->
+              <path d="M6 6 H82 V24 H52 V84 H36 V24 H6 Z" stroke="#FFFFFF" stroke-width="4.5" fill="rgba(255,255,255,0.05)" stroke-linejoin="miter"/>
+              <path d="M92 84 V6 H110 V84 Z" stroke="#FFFFFF" stroke-width="4.5" fill="rgba(255,255,255,0.05)" stroke-linejoin="miter"/>
+              <path d="M192 6 V84 H210 V6 Z" stroke="#FFFFFF" stroke-width="4.5" fill="rgba(255,255,255,0.05)" stroke-linejoin="miter"/>
+              <!-- Bolder 8px green V path with double neon glow -->
+              <path d="M104 10 L151 68 L198 10" stroke="#CDF803" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#lineGlow)"/>
+            </svg>
+          </div>
+
+          <!-- Satellite nodes -->
+          <div class="satellite" data-index="0" style="--angle: 270deg; --dist: 170px;">
+            <div class="satellite-inner">
+              <span class="satellite-abbr">WP</span>
+              <span class="satellite-label">WordPress</span>
+            </div>
+          </div>
+          <div class="satellite" data-index="1" style="--angle: 330deg; --dist: 155px;">
+            <div class="satellite-inner">
+              <span class="satellite-abbr">WC</span>
+              <span class="satellite-label">WooCommerce</span>
+            </div>
+          </div>
+          <div class="satellite" data-index="2" style="--angle: 30deg; --dist: 165px;">
+            <div class="satellite-inner">
+              <span class="satellite-abbr">SEO</span>
+              <span class="satellite-label">Optimization</span>
+            </div>
+          </div>
+          <div class="satellite" data-index="3" style="--angle: 90deg; --dist: 160px;">
+            <div class="satellite-inner">
+              <span class="satellite-abbr">⚡</span>
+              <span class="satellite-label">Automation</span>
+            </div>
+          </div>
+          <div class="satellite" data-index="4" style="--angle: 150deg; --dist: 170px;">
+            <div class="satellite-inner">
+              <span class="satellite-abbr">🚀</span>
+              <span class="satellite-label">Speed</span>
+            </div>
+          </div>
+          <div class="satellite" data-index="5" style="--angle: 210deg; --dist: 155px;">
+            <div class="satellite-inner">
+              <span class="satellite-abbr">&lt;/&gt;</span>
+              <span class="satellite-label">Dev</span>
+            </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#about" class="hero-scroll-hint" id="heroScrollHint">
+        <div class="scroll-mouse">
+          <div class="scroll-dot"></div>
+        </div>
+        <span class="scroll-text">SCROLL TO EXPLORE</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- COUNTDOWN STATS BAR BRIDGING SECTION        -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="stats-bar-section" id="statsBar">
+    <div class="stats-bar-container">
+      <div class="stats-grid">
+        
+        <!-- Column 1: Years Experience -->
+        <div class="stats-col" data-col="1">
+          <div class="stats-col-hover-glow"></div>
+          <div class="stats-metric-wrap">
+            <span class="stats-number" data-target="5" data-prefix="0" data-suffix="+">00+</span>
+          </div>
+          <h3 class="stats-title">YEARS EXPERIENCE</h3>
+          <p class="stats-subtext">WordPress &amp; Digital Automation</p>
+          <div class="stats-accent-line"></div>
+        </div>
+
+        <div class="stats-divider"></div>
+
+        <!-- Column 2: Completed Orders -->
+        <div class="stats-col" data-col="2">
+          <div class="stats-col-hover-glow"></div>
+          <div class="stats-metric-wrap">
+            <span class="stats-number" data-target="200" data-prefix="" data-suffix="+">000+</span>
+          </div>
+          <h3 class="stats-title">COMPLETED ORDERS</h3>
+          <p class="stats-subtext">Fiverr, Kwork &amp; Direct Projects</p>
+          <div class="stats-accent-line"></div>
+        </div>
+
+        <div class="stats-divider"></div>
+
+        <!-- Column 3: Satisfied Clients -->
+        <div class="stats-col" data-col="3">
+          <div class="stats-col-hover-glow"></div>
+          <div class="stats-metric-wrap">
+            <span class="stats-number" data-target="150" data-prefix="" data-suffix="+">000+</span>
+          </div>
+          <h3 class="stats-title">SATISFIED CLIENTS</h3>
+          <p class="stats-subtext">Global 5-Star Rated Work</p>
+          <div class="stats-accent-line"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SPECIALIZED SERVICES TECH ECOSYSTEM SECTION  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="services-section" id="services">
+    <div class="services-bg-glow"></div>
+    <div class="services-container">
+      
+      <!-- Section Header -->
+      <div class="services-header" id="servicesHeader">
+        <div class="services-tag">
+          <span class="tag-dot"></span>
+          <span>WORDPRESS &amp; DIGITAL AUTOMATION ECOSYSTEM</span>
+        </div>
+        <h2 class="services-title">MY SPECIALIZED SERVICES</h2>
+        <p class="services-subheadline">Architecting high-performance WordPress infrastructure, cloud pipelines, and automated growth engines.</p>
+      </div>
+
+      <!-- Services Grid (Asymmetric 4 Columns) -->
+      <div class="services-grid" id="servicesGrid">
+
+        <!-- Card 01: FluentCRM Setup & Automation -->
+        <div class="service-card" data-service="1">
+          <span class="service-index">01</span>
+          <div class="service-card-glow"></div>
+          <div class="service-card-bg-pattern"></div>
+          <div class="service-laser-border">
+            <svg class="laser-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="laser-rect" x="0" y="0" width="100" height="100" rx="14" ry="14" />
+            </svg>
+          </div>
+          <div class="service-icon-wrap">
+            <div class="service-icon-glow"></div>
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <h3 class="service-card-title">FluentCRM Setup &amp; Automation</h3>
+          <p class="service-card-desc">Setup &amp; automate FluentCRM, contact management, and automated email funnels.</p>
+          <div class="service-tendril"></div>
+        </div>
+
+        <!-- Card 02: AWS S3 & CloudFront Integration -->
+        <div class="service-card" data-service="2">
+          <span class="service-index">02</span>
+          <div class="service-card-glow"></div>
+          <div class="service-card-bg-pattern"></div>
+          <div class="service-laser-border">
+            <svg class="laser-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="laser-rect" x="0" y="0" width="100" height="100" rx="14" ry="14" />
+            </svg>
+          </div>
+          <div class="service-icon-wrap">
+            <div class="service-icon-glow"></div>
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 10h-1.26A8 8 0 1 1 9 20h9a5 5 0 0 0 0-10z"></path>
+            </svg>
+          </div>
+          <h3 class="service-card-title">AWS S3 &amp; CloudFront Integration</h3>
+          <p class="service-card-desc">Offload media libraries to Amazon S3 &amp; deliver assets globally via CloudFront CDN.</p>
+          <div class="service-tendril"></div>
+        </div>
+
+        <!-- Card 03: Omnisend Ecommerce Automation -->
+        <div class="service-card" data-service="3">
+          <span class="service-index">03</span>
+          <div class="service-card-glow"></div>
+          <div class="service-card-bg-pattern"></div>
+          <div class="service-laser-border">
+            <svg class="laser-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="laser-rect" x="0" y="0" width="100" height="100" rx="14" ry="14" />
+            </svg>
+          </div>
+          <div class="service-icon-wrap">
+            <div class="service-icon-glow"></div>
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Omnisend Ecommerce Automation</h3>
+          <p class="service-card-desc">E-commerce email automation for WooCommerce, abandoned cart recovery &amp; workflows.</p>
+          <div class="service-tendril"></div>
+        </div>
+
+        <!-- Card 04: FluentSMTP Configuration -->
+        <div class="service-card" data-service="4">
+          <span class="service-index">04</span>
+          <div class="service-card-glow"></div>
+          <div class="service-card-bg-pattern"></div>
+          <div class="service-laser-border">
+            <svg class="laser-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="laser-rect" x="0" y="0" width="100" height="100" rx="14" ry="14" />
+            </svg>
+          </div>
+          <div class="service-icon-wrap">
+            <div class="service-icon-glow"></div>
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <h3 class="service-card-title">FluentSMTP Configuration</h3>
+          <p class="service-card-desc">Configure FluentSMTP &amp; resolve WordPress transactional email delivery failures.</p>
+          <div class="service-tendril"></div>
+        </div>
+
+        <!-- Card 05: SMTP & Email Delivery Repair -->
+        <div class="service-card" data-service="5">
+          <span class="service-index">05</span>
+          <div class="service-card-glow"></div>
+          <div class="service-card-bg-pattern"></div>
+          <div class="service-laser-border">
+            <svg class="laser-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="laser-rect" x="0" y="0" width="100" height="100" rx="14" ry="14" />
+            </svg>
+          </div>
+          <div class="service-icon-wrap">
+            <div class="service-icon-glow"></div>
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="service-card-title">SMTP &amp; Email Delivery Repair</h3>
+          <p class="service-card-desc">Diagnose mail server failures, fix SPF/DKIM records &amp; configure reliable SMTP routes.</p>
+          <div class="service-tendril"></div>
+        </div>
+
+        <!-- Card 06: Live Chat Integration -->
+        <div class="service-card" data-service="6">
+          <span class="service-index">06</span>
+          <div class="service-card-glow"></div>
+          <div class="service-card-bg-pattern"></div>
+          <div class="service-laser-border">
+            <svg class="laser-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="laser-rect" x="0" y="0" width="100" height="100" rx="14" ry="14" />
+            </svg>
+          </div>
+          <div class="service-icon-wrap">
+            <div class="service-icon-glow"></div>
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Live Chat Integration</h3>
+          <p class="service-card-desc">Install Tidio, Crisp, Jivo, or Tawk.to live chat widgets for instant lead engagement.</p>
+          <div class="service-tendril"></div>
+        </div>
+
+        <!-- Card 07: MonsterInsights Analytics -->
+        <div class="service-card" data-service="7">
+          <span class="service-index">07</span>
+          <div class="service-card-glow"></div>
+          <div class="service-card-bg-pattern"></div>
+          <div class="service-laser-border">
+            <svg class="laser-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="laser-rect" x="0" y="0" width="100" height="100" rx="14" ry="14" />
+            </svg>
+          </div>
+          <div class="service-icon-wrap">
+            <div class="service-icon-glow"></div>
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </div>
+          <h3 class="service-card-title">MonsterInsights Analytics</h3>
+          <p class="service-card-desc">Configure MonsterInsights &amp; Google Analytics 4 (GA4) to track traffic &amp; conversion events.</p>
+          <div class="service-tendril"></div>
+        </div>
+
+        <!-- Card 08: Social Chat Buttons -->
+        <div class="service-card" data-service="8">
+          <span class="service-index">08</span>
+          <div class="service-card-glow"></div>
+          <div class="service-card-bg-pattern"></div>
+          <div class="service-laser-border">
+            <svg class="laser-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="laser-rect" x="0" y="0" width="100" height="100" rx="14" ry="14" />
+            </svg>
+          </div>
+          <div class="service-icon-wrap">
+            <div class="service-icon-glow"></div>
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Social Chat Buttons</h3>
+          <p class="service-card-desc">Install interactive social chat buttons (WhatsApp, Messenger, Click-to-Call) for quick client contact.</p>
+          <div class="service-tendril"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- ABOUT SECTION                               -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="about-section" id="about">
+    <div class="about-container">
+      <div class="about-grid">
+        
+        <!-- Left Column: Profile Card -->
+        <div class="about-left" id="aboutLeft">
+          <div class="about-profile-card">
+            <div class="profile-card-glow"></div>
+            <div class="profile-card-scanline"></div>
+            
+            <div class="profile-badge">
+              <span class="badge-dot"></span>
+              <span>WORDPRESS DEVELOPMENT &amp; DIGITAL AUTOMATION SPECIALIST</span>
+            </div>
+
+            <h2 class="profile-headline">MEET THAMINDU MANUPRIYA</h2>
+
+            <!-- Value Proposition Checklist -->
+            <div class="about-checklist">
+              <div class="checklist-item">
+                <div class="check-icon-wrap">
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <span class="check-text">Professional &amp; Confident Delivery</span>
+              </div>
+
+              <div class="checklist-item">
+                <div class="check-icon-wrap">
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <span class="check-text">Helpful &amp; Client-Centric Communication</span>
+              </div>
+
+              <div class="checklist-item">
+                <div class="check-icon-wrap">
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <span class="check-text">Technically Knowledgeable (WordPress, AWS, SMTP, CRMs)</span>
+              </div>
+
+              <div class="checklist-item">
+                <div class="check-icon-wrap">
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <span class="check-text">Clear &amp; Result-Focused Execution</span>
+              </div>
+
+              <div class="checklist-item">
+                <div class="check-icon-wrap">
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="#CDF803" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <span class="check-text">Reliable &amp; 100% Quality Guaranteed</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Column: Story & Skill Stack -->
+        <div class="about-right" id="aboutRight">
+          
+          <!-- Header -->
+          <div class="about-header">
+            <div class="about-subtitle">
+              <span class="subtitle-dot"></span>
+              <span>ABOUT MY WORKFLOW</span>
+            </div>
+            <h2 class="about-title">Building Better WordPress &amp; Automation Experiences.</h2>
+          </div>
+
+          <!-- Paragraphs -->
+          <div class="about-story">
+            <p class="story-paragraph">I specialize in architecting high-performance WordPress infrastructure, fixing complex email delivery failures, and setting up intelligent marketing automation engines that convert visitors into loyal clients.</p>
+            <p class="story-paragraph">Whether offloading heavy media libraries to AWS S3 &amp; CloudFront CDN or configuring seamless FluentCRM &amp; Omnisend workflows, my goal is to deliver clean, scalable, and bulletproof solutions.</p>
+          </div>
+
+          <!-- Interactive Tech Stack Pills -->
+          <div class="about-tech-stack">
+            
+            <!-- Group 1: WordPress & Cloud -->
+            <div class="tech-group">
+              <span class="tech-group-title">WORDPRESS &amp; CLOUD INFRASTRUCTURE</span>
+              <div class="tech-pills">
+                <span class="tech-pill magnetic">WordPress</span>
+                <span class="tech-pill magnetic">WooCommerce</span>
+                <span class="tech-pill magnetic">AWS S3</span>
+                <span class="tech-pill magnetic">CloudFront CDN</span>
+                <span class="tech-pill magnetic">WP Offload Media</span>
+              </div>
+            </div>
+
+            <!-- Group 2: Automation & SMTP -->
+            <div class="tech-group">
+              <span class="tech-group-title">AUTOMATION &amp; EMAIL SYSTEMS</span>
+              <div class="tech-pills">
+                <span class="tech-pill magnetic">FluentCRM</span>
+                <span class="tech-pill magnetic">Omnisend</span>
+                <span class="tech-pill magnetic">FluentSMTP</span>
+                <span class="tech-pill magnetic">Transactional Email</span>
+                <span class="tech-pill magnetic">Webhooks</span>
+              </div>
+            </div>
+
+            <!-- Group 3: Analytics & Chat -->
+            <div class="tech-group">
+              <span class="tech-group-title">ANALYTICS &amp; CLIENT ENGAGEMENT</span>
+              <div class="tech-pills">
+                <span class="tech-pill magnetic">MonsterInsights</span>
+                <span class="tech-pill magnetic">GA4</span>
+                <span class="tech-pill magnetic">Tidio / Crisp</span>
+                <span class="tech-pill magnetic">Tawk.to</span>
+                <span class="tech-pill magnetic">WhatsApp Chat</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="placeholder-section" id="portfolio">
+    <div class="placeholder-inner">
+      <h2>Portfolio</h2>
+      <p>Content coming soon</p>
+    </div>
+  </section>
+  <section class="placeholder-section" id="contact">
+    <div class="placeholder-inner">
+      <h2>Contact</h2>
+      <p>Content coming soon</p>
+    </div>
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FLOATING GLASS CTA DOCK (PERSISTENT ON SCROLL) -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="floating-cta-dock" id="floatingCtaDock">
+    <a href="https://www.fiverr.com/thamindumanu01" target="_blank" rel="noopener noreferrer" class="btn-primary btn-dock magnetic" id="btnDockPrimary">
+      <span class="btn-primary-text">LET'S WORK TOGETHER →</span>
+      <div class="btn-primary-glow"></div>
+    </a>
+    <div class="dock-divider"></div>
+    <div class="dock-badges">
+      <a href="https://www.fiverr.com/thamindumanu01" target="_blank" rel="noopener noreferrer" class="badge badge-fiverr" id="badgeDockFiverr">
+        <span class="badge-dot"></span>
+        Fiverr ↗
+      </a>
+      <div class="badge badge-upwork" id="badgeDockUpwork">
+        Upwork
+        <span class="badge-tag">SOON</span>
+        <div class="badge-tooltip">Upwork profile link launching soon</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
